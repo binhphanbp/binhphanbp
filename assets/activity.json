@@ -1,43 +1,8 @@
 {
   "username": "binhphanbp",
-  "updatedAt": "2026-12-12T15:35:36.688Z",
+  "updatedAt": "2026-12-13T14:26:15.778Z",
   "publicRepos": 20,
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-08",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-09",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-10",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-11",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-12",
-      "count": 11,
-      "level": 1
-    },
-    {
-      "date": "2025-12-13",
-      "count": 20,
-      "level": 2
-    },
     {
       "date": "2025-12-14",
       "count": 16,
@@ -1857,6 +1822,11 @@
       "date": "2026-12-12",
       "count": 3,
       "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "level": 0
     }
   ]
 }
